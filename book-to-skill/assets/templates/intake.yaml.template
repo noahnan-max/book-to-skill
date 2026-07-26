@@ -1,0 +1,13 @@
+source_id: "<source-slug>"
+source_ref: "<workspace-relative-path-or-user-reference>"
+source_type: "pdf|epub|docx|html|txt|md|rtf|other"
+request_type: "note-pack|knowledge-pack|skill-pack|cluster-merge|cross-book-synthesis"
+topic: null
+profile: "general|strategy"
+rights: "public|personal_local|company_internal|restricted|unknown"
+confidentiality: "public|personal|company_internal|restricted"
+allowed_outputs:
+  share_raw_text: false
+  use_short_anchors: true
+  share_original_synthesis: true
+created_at: "<iso8601>"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Book to Skill｜拆书Skill"
+  short_description: "把书籍编译成可追溯、可验证、可调用、可持续迭代的方法系统"
+  default_prompt: "Use $book-to-skill to turn this book into a traceable, tested skill pack."

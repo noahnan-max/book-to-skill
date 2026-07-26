@@ -1,0 +1,14 @@
+skill_name: "<skill-name>"
+generated_at: "<iso8601>"
+sections:
+  - skill_section: "<section heading>"
+    concept_or_synthesis: "<relative-path#anchor>"
+    verified_units:
+      - "<verified-unit-id>"
+    candidate_units:
+      - "<candidate-unit-id>"
+    note: "<relative-path#anchor>"
+    relevance: "<relative-path>"
+    extraction_metadata: "<relative-path>"
+    source_ref: "<user-reference-or-workspace-relative-path>"
+    status: "verified|draft|needs_review"

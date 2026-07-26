@@ -1,0 +1,22 @@
+{
+  "skill_or_unit": "<slug-or-unit-id>",
+  "source": "<verified-unit-or-concept-id>",
+  "should_trigger": [
+    {
+      "prompt": "<request that should activate the method>",
+      "expected_behavior": "<required behavior>"
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "<similar request outside the method's scope>",
+      "expected_behavior": "<behavior to avoid>"
+    }
+  ],
+  "edge_case": [
+    {
+      "prompt": "<ambiguous boundary case>",
+      "expected_behavior": "<clarification or safe constraint>"
+    }
+  ]
+}
