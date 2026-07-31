@@ -1,11 +1,20 @@
 ---
 name: book-to-skill
-description: "Compile books and long-form sources into traceable, tested, reusable AI skills and knowledge packs. Use when the user asks to 深度阅读, 拆书, 提炼方法, 跨书综合, 把书变成Skill, book2skill, or turn PDF/EPUB/DOCX/HTML/TXT/Markdown books into operational frameworks with source anchors, boundaries, pressure tests, and lineage. Use for method, strategy, management, professional, and non-fiction sources; not for casual plot summaries or requests that only need a short synopsis."
+description: "把书籍和长篇资料编译为可追溯、可验证、可复用的 AI Skill 与知识包。Use when users ask for 深度阅读、拆书、提炼方法、跨书综合、把书变成 Skill/book2skill, or convert PDF/EPUB/DOCX/HTML/TXT/Markdown sources into operational frameworks with source anchors, evidence gates, pressure tests, boundaries, and lineage; not for casual plot summaries."
 ---
 
 # Book to Skill（拆书Skill）
 
 Turn a book from passive reading material into a reusable method system. Preserve source traceability, reject weak ideas, merge repeated knowledge, and create a Skill Pack only when the method is stable enough.
+
+## 中文介绍
+
+这不是“把一本书压缩成几页摘要”，而是把长篇内容编译成一套能被 AI Agent 稳定调用、能追到原文证据、也经得起反例检验的方法系统。
+
+- **适合谁**：需要深度拆书、建立主题知识库、融合多本书观点，或把成熟方法发布成 Skill 的研究者和团队。
+- **解决什么**：避免摘抄堆积、概念重复、来源丢失，以及未经验证的观点直接进入知识库。
+- **标准产出**：研究问题、来源地图、候选方法单元、证据锚点、压力测试、知识合并记录和可安装 Skill Pack。
+- **核心价值**：不仅告诉你“书里说了什么”，还回答“哪些方法值得复用、适用边界在哪里、遇到什么证据应当推翻”。
 
 ## Operating contract
 
